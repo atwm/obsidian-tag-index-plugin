@@ -1,0 +1,10 @@
+{
+    "id": "tag-index-generator",
+    "name": "Tag Index Generator",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "Generates and maintains tag index files listing all notes for each tag.",
+    "author": "Andrew Maier",
+    "authorUrl": "",
+    "isDesktopOnly": false
+}
